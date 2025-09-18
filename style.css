@@ -1,0 +1,26 @@
+body{
+            background-color: rgb(159, 185, 185);
+        }
+        h1{
+            color: rgb(133, 15, 15);
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            font-size: 50px;
+        }
+        h2{
+            color: darkblue;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 35px;
+        }
+        h3{
+            color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 15px;
+        }
+        code{
+            color:rgb(190, 29, 7)
+        }
+        .tipos{
+            color: rgb(145, 88, 4);
+            font-size: 20px;
+            font-weight: bold;
+        }

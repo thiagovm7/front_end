@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estudos em Front-End</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Front-End</h1>
+    <hr>
+        
+<!--Introdução ao HTML e TAGS-->
+<section>
+    <h2>Estudos em HTML</h2>
+    <h3>
+        Já pra começar a brincadeira, vamos entender uma coisa: HTML não é linguagem de programação!<br>
+        HTML é uma linguagem de marcação. Só pra dizer onde tá o quê! <br><br>
+       - Ah! Pô! Então não é tão importante assim, né?!<br><br>
+        <b>Pêêêê!!</b> - Errado, nobre cidadão!<br><br>
+        O navegador só consegue ler em html. Logo, essa kcta é importante pra dedéu! Sacou?!<br><br>
+        A coisa é até fácil. Mas tem umas TAGS pra a gente conhecer.<br> A maioria nem precisa decorar! Só saber que existe. <br>Com o tempo o cabra vai pegando costume e termina decorando as que mais gosta de usar.<br><br>
+        - Sim, mas... O que danado é TAG?<br><br>
+        Rapaz... que agonia tua! Parece gato que vai cagar! Oxe!<br>
+        Eu já ia falar, macho!<br><br>
+        TAGS são palavra de comando, que quando inseridos no código entre os sinais 'menor que' e 'maior que', indicam uma determinada ação. Geralmente, possuem uma TAG de fechamento com o sinal /. Exemplo:   &lt;TAG&gt; texto &lt;/TAG&gt;<br><br>
+    </h3>
+</section>
+
+    <h3 style="color: rgb(119, 16, 16); font-size: 20px;"><u>TAGS importantes e uso na prática:</u></h3> <br>
+        
+<!--Tags estruturais-->
+<section>
+        <p class="tipos">Tags Estruturais e de Documentos:</p>    
+    <h3><code>&lt;html&gt;</code></h3>
+        <p>
+            Elemento raiz. Essa tag deve envolver todo o código.<br>
+            TAG: &lt;html&gt;código&lt;/html&gt;<br>
+            Nessa tag, pode-se inserir o atributo lang para definir o idioma do documento. Exemplo: &lt;html lang="pt-br"&gt;
+        </p>
+    <h3><code>&lt;head&gt;</code></h3>
+        <p>
+            A tag head envolve as informações do documento, como título, links para arquivos externos (css, js, fontes etc), metadados, scripts etc.<br>
+            TAG: &lt;head&gt; informações do documento &lt;/head&gt;<br>            
+        </p>
+    <h3><code>&lt;title&gt;</code></h3>
+        <p>
+            Define o título do documento, que aparece na aba do navegador.<br>
+            TAG: &lt;title&gt; título do documento &lt;/title&gt;<br>            
+        </p>
+    <h3><code>&lt;body&gt;</code></h3>
+        <p>
+            Envolve todo o conteúdo visível da página, como textos, imagens, vídeos etc.<br>
+            TAG: &lt;body&gt; conteúdo visível &lt;/body&gt;<br>
+        </p>
+    <h3><code>DOCTYPE</code></h3>
+        <p>
+            Não é uma tag, mas é uma declaração que deve ser a primeira linha do código HTML. Informa ao navegador qual versão do HTML está sendo usada.<br>
+            Declaração para HTML5: &lt;!DOCTYPE html&gt;<br><br>
+            OBS: Ao digitar ! no VS Code, aparece a opção de autocompletar o código básico do HTML, incluindo o DOCTYPE.
+        </p>
+</section>
+
+<!--Tags de formatação-->
+<section class='Tags' id='formatacao'>
+        <p class="tipos">Tags de Formatação de Texto:</p>    
+    <h3><code>&lt;b&gt;</code></h3>
+        <p>
+            Serve para deixar um texto em negrito.<br>
+            TAG: &lt;b&gt;exemplo&lt;/b&gt;<br>
+            Saída: <b>exemplo</b>
+        </p>
+    <h3><code>&lt;strong&gt;</code></h3>
+        <p>
+            Deixa o texto 'em negrito'. Mas essa é semântica - tem um significado. Foi feita para deixar mais forte. Serve para leitores de tela identificarem a relevância do trecho.<br>
+            TAG: &lt;strong&gt;exemplo&lt;/strong&gt;<br>
+            Saída: <strong>exemplo</strong>
+        </p>
+    <h3><code>&lt;i&gt;</code></h3>
+        <p>
+            Deixa o texto em itálico. <br>
+            TAG: &lt;i&gt;exemplo&lt;/i&gt;<br>
+            Saída: <i>exemplo</i>
+        </p>
+    <h3><code>&lt;em&gt;</code></h3>
+        <p>
+            Ênfase - Deixa o texto em itálico, mas funciona com a Strong, tendo valor semântico. <br>
+            TAG: &lt;em&gt;exemplo&lt;/em&gt;<br>
+            Saída: <em>exemplo</em>
+        </p>
+    <h3><code>&lt;em&gt;</code></h3>
+        <p>
+            Ênfase - Deixa o texto em itálico, mas assim como o strong, tem valor semântico. <br>
+            TAG: &lt;em&gt;exemplo&lt;/em&gt;<br>
+            Saída: <em>exemplo</em>
+        </p>
+    <h3><code>&lt;u&gt;</code></h3>
+        <p>
+            Sublinhado - Deixa o texto sublinhado. <br>
+            TAG: &lt;u&gt;exemplo&lt;/u&gt;<br>
+            Saída: <u>exemplo</u>
+        </p>
+    
+    <h3><code>&lt;br&gt;</code></h3>
+        <p>
+            Insere uma quebra de linha no texto.<br>
+            Não possui tag de fechamento. <br>
+            TAG: exemplo linha 1 &lt;br&gt; exemplo linha2 <br>
+            Saída: <br>exemplo linha 1 <br> exemplo linha 2
+        </p>    
+</section>
+        
+<!--tags de paragrafo-->
+<section class="Tags" id="paragrafo">
+        <p class="tipos">Tags de Parágrafo e Estruturação de Conteúdo:</p>
+    <h3><code>&lt;h1&gt; à &lt;h6&gt;</h3></code>
+        <p>
+            Definem os títulos da página respeitando a hierarquia do h1 (mais relevante) ao h6 (menos relevante). <br>
+            TAG: &lt;h1&gt;exemplo h1&lt;/h1&gt;<br>&lt;h2&gt;exemplo h2&lt;/h2&gt;<br>&lt;h3&gt;exemplo h3&lt;/h3&gt;<br>&lt;h4&gt;exemplo h4&lt;/h4&gt;<br>&lt;h5&gt;exemplo h5&lt;/h5&gt;<br>&lt;h6&gt;exemplo h6&lt;/h6&gt;<br><br>
+            Saída: 
+            <h1 style="color: black; font-size: 2em; font-family: 'Times New Roman';"  >exemplo h1</h1>
+            <h2 style="color: black; font-size: 1.5em; font-family: 'Times New Roman';"  >exemplo h2</h2>
+            <h3>exemplo h3</h3>
+            <h4>exemplo h4</h4>
+            <h5>exemplo h5</h5>
+            <h6>exemplo h6</h6>
+        </p>
+   <h3><code>&lt;p&gt;</code></h3>
+        <p>
+            Cria um parágrafo.<br>
+            TAG: &lt;p&gt;O rato roeu a roupa do Rei de Roma&lt;/p&gt; &lt;p&gt;O Rei de Roma matou o puto do rato.&lt;/p&gt;<br>
+            Saída: <p>O rato roeu a roupa do Rei de Roma</p><p>O Rei de Roma matou o puto do rato.</p>
+        </p>
+    <h3><code>&lt;div&gt;</code></h3>
+        <p>
+            Define uma seção ou divisão no documento. Usada para agrupar elementos e aplicar estilos com CSS.<br>
+            TAG: &lt;div style="border: 1px solid black; padding: 10px; width: fit-content;"&gt;Conteúdo dentro de uma div&lt;/div&gt;<br><br>
+            - KCT, macho! Cê meteu um catatau de coisa dentro da tag div! <br><br>
+            Relaxa! A div é um container, saca?! Serve pra agrupar outros elementos. Pode ter texto, imagem, vídeo, tabela, parágrafo, o que tu quiser!<br>
+            Esse mói de coisa são os atributos. Mais pra frente a gente vê ele direitinho. Por enquanto, basta saber que a saída fica assim:<br>
+            Saída: <div style="border: 1px solid black; padding: 10px; width: fit-content;">Conteúdo dentro de uma div</div>
+        </p>
+    <h3><code>&lt;span&gt;</code></h3>
+        <p>
+            Define uma seção em linha no documento. Usada para aplicar estilos a partes específicas do texto sem criar uma nova linha.<br>
+            TAG: &lt;span style="color: red;"&gt;Texto em vermelho&lt;/span&gt;<br><br>
+            - E essa tal de span, macho? É igual a div?<br><br>
+            Quase isso! A diferença é que a div cria uma nova linha, enquanto a span não. A span é usada pra estilizar partes do texto dentro de um parágrafo, por exemplo.<br>
+            Então a linha de código acima fica assim:<br>
+            Saída: <span style="color: red;">Texto em vermelho</span>
+        </p>    
+    <h3><code>img</code></h3>
+        <p>
+            Insere uma imagem na página usando o atributo src para definir o caminho da imagem e alt para texto alternativo.<br>
+            TAG: &lt;img src="caminho/da/imagem.jpg" alt="Descrição da imagem" width="largura da imagem" heidth="altura da imagem"&gt;<br><br>
+            OBS: A tag img não possui tag de fechamento.<br><br>
+            Saída: <img src="r2d2.png" alt="Imagem de R2D2" width="200px" height="auto">
+        </p>
+
+</section>
+        
+<!--Tags de Links e Listas-->
+<section>
+        <p class="tipos">Tags de Links e Listas:</p>
+<h3><code>&lt;a&gt;</code></h3>
+        <p>
+            Âncora - Cria um link para uma página ou um recurso usando o atributo href.<br>
+            TAG: &lt;a href='www.google.com'&gt;Google&lt;/a&gt;<br>
+            Saída: <a href="www.google.com">Google</a>
+        </p>
+</section>
+</body>
+</html>
